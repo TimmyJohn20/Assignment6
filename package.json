@@ -1,0 +1,17 @@
+{
+  "name": "assignment6",
+  "version": "1.0.0",
+  "description": "Week 6 Express REST API refactored to use a persistent PostgreSQL database (Assignment 6).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  }
+}
